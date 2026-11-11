@@ -5,4 +5,3 @@ These are R scripts to help analyse fisheries acoustics data of observations of 
 
 These scripts can be used with the data found here: https://source.coop/mcox/testkrillswarm.  The scripts can be used to make some of the figures and biomass estimates found in: Cox et al 'Super-swarms of krill provide an oasis for foraging whales'.
 
-NB At the request of the journal Limnology and Oceanography (L&O), there is also a static (as 18 August 2026) copy of this code also available at https://source.coop/mcox/testkrillswarm
